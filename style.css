@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f7fc;
+}
+
+.container{
+    width:700px;
+    margin:50px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#1e3a8a;
+}
+
+h2{
+    text-align:center;
+    color:#2563eb;
+}
+
+h3{
+    color:#111827;
+}
+
+.progress{
+    width:100%;
+    background:#ddd;
+    border-radius:10px;
+    height:25px;
+    overflow:hidden;
+    margin:20px 0;
+}
+
+.progress-bar{
+    height:25px;
+    background:#22c55e;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:8px 0;
+    font-size:18px;
+}
+
+a{
+    display:block;
+    width:220px;
+    margin:30px auto;
+    text-align:center;
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+a:hover{
+    background:#1d4ed8;
+}
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:15px 0;
+}
+
+.badge{
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:15px;
+    font-weight:bold;
+    color:white;
+}
+
+.matched{
+    background:#28a745;
+}
+
+.missing{
+    background:#dc3545;
+}
+.skills{
+    margin:15px 0;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    color:white;
+    font-weight:bold;
+}
+
+.missing{
+    background:#dc3545;
+}

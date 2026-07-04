@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📄 Smart Resume Analysis Result</h1>
+
+    <h2>Match Score: {{ score }}%</h2>
+
+    <div class="progress">
+        <div class="progress-bar" style="width: {{ score }}%;"></div>
+    </div>
+
+    <h3>Matching Skills</h3>
+    <ul>
+        {% for skill in matched %}
+            <li>{{ skill }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>❌ Missing Skills</h3>
+
+<div class="skills">
+    {% for skill in missing %}
+        <span class="badge missing">{{ skill }}</span>
+    {% endfor %}
+</div>
+
+<h3>💡 Suggestions</h3>
+
+<ul>
+    {% for skill in missing %}
+        <li>Learn {{ skill }} to improve your resume match.</li>
+    {% endfor %}
+</ul>
+
+    <a href="/">Analyze Another Resume</a>
+</div>
+
+</body>
+</html>

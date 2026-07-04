@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Resume Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+<h1>📄 Smart Resume Analyzer</h1>
+<p class="subtitle">Compare your resume with a job description instantly.
+</p>
+
+    <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+        <p>Upload Resume (PDF)</p>
+        <input type="file" name="resume" accept=".pdf" required>
+
+        <br><br>
+
+        <p>Paste Job Description</p>
+
+        <textarea
+            name="job_description"
+            rows="10"
+            cols="60"
+            placeholder="Paste Job Description here..."
+            required></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Analyze Resume
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
